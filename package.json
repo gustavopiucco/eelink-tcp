@@ -1,0 +1,35 @@
+{
+  "name": "genesi-tracker-tcp-service",
+  "version": "1.0.0",
+  "description": "TCP Server",
+  "main": "dist/server.mjs",
+  "type": "module",
+  "scripts": {
+    "dev": "tsup --watch --onSuccess \"node dist/server.mjs\"",
+    "build": "tsup",
+    "start": "node dist/server.mjs"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      
+    ]
+  },
+  "keywords": [
+    "tcp",
+    "server",
+    "nodejs",
+    "typescript"
+  ],
+  "author": "Gustavo Piucco",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^20.10.6",
+    "tsup": "^8.5.1",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.4",
+    "mongodb": "^6.21.0",
+    "uuid": "^13.0.0"
+  }
+}
